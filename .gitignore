@@ -1,0 +1,30 @@
+# Smart Supermarket - Git Ignore File
+
+# XAMPP / Server files
+.htaccess
+
+# Setup files (security - delete after use)
+setup/
+
+# PHP error logs
+*.log
+error_log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Environment/config overrides
+config/local.php
+
+# Temporary files
+*.tmp
+*.temp
+~*
